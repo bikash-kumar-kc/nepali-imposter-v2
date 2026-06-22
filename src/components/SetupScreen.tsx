@@ -147,7 +147,7 @@ export default function SetupScreen({
           Nepali Party Game
         </p>
         <h1 className="font-display mt-1 text-3xl font-semibold text-ink">
-          Kohi Ho?
+          Koo Ho?
         </h1>
         <p className="mt-1 text-sm text-ink-soft">
           Everyone gets the same word. One of you doesn&apos;t.
